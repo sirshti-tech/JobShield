@@ -39,3 +39,7 @@ notebooks/models/
 
 # Dataset may contain raw/private data
 data/raw/jobs.csv
+
+# Local review backups and temporary diffs
+app_changes.txt
+backups/
